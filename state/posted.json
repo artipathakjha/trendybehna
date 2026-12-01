@@ -109,13 +109,14 @@
  },
  "amazon-B07RCYYF2P": {
   "_fail": {
-   "pinterest": 2
+   "pinterest": 3
   },
   "facebook": "2026-11-30T10:43:33+00:00 1358373194033893_122116115265530314",
   "facebook_reel": "2026-11-30T10:43:51+00:00 1631770448189439",
   "instagram": "2026-11-30T10:43:44+00:00 18389790334228422",
   "instagram_feed": "2026-11-30T14:11:20+00:00 18002354237825705",
   "instagram_reel": "2026-11-30T10:44:22+00:00 18116816702611115",
+  "pinterest": "skipped 2026-12-01T04:41:24+00:00 HTTP 401: {'code': 3, 'message': \"Your token does not have sufficient permissions to perform this operation. Please ensure your token is authorized with the correct set of scopes. Missing: ['pins:read",
   "telegram": "2026-11-30T10:43:29+00:00 69",
   "threads": "2026-11-30T10:44:36+00:00 18131889305486412"
  },
