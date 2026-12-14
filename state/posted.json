@@ -350,13 +350,15 @@
    "instagram": 1,
    "instagram_feed": 1,
    "instagram_reel": 1,
-   "pinterest": 2,
+   "pinterest": 3,
    "threads": 1
   },
   "facebook": "2026-12-14T08:41:58+00:00 1358373194033893_122121066711530314",
   "facebook_reel": "2026-12-14T08:42:16+00:00 41554231887497252",
   "instagram": "2026-12-14T08:42:09+00:00 18146056558712823",
+  "instagram_feed": "2026-12-14T14:11:49+00:00 18667698910009567",
   "instagram_reel": "2026-12-14T08:42:39+00:00 18171820099488097",
+  "pinterest": "skipped 2026-12-14T14:11:28+00:00 HTTP 401: {'code': 3, 'message': \"Your token does not have sufficient permissions to perform this operation. Please ensure your token is authorized with the correct set of scopes. Missing: ['pins:read",
   "telegram": "2026-12-14T05:14:36+00:00 98",
   "threads": "2026-12-14T08:42:51+00:00 17922955443497173"
  },
