@@ -343,6 +343,18 @@
   "telegram": "2026-11-01T04:41:12+00:00 11",
   "threads": "2026-11-01T04:42:26+00:00 17994152256111992"
  },
+ "myntra-19798116": {
+  "_fail": {
+   "facebook": 1,
+   "facebook_reel": 1,
+   "instagram": 1,
+   "instagram_feed": 1,
+   "instagram_reel": 1,
+   "pinterest": 1,
+   "threads": 1
+  },
+  "telegram": "2026-12-14T05:14:36+00:00 98"
+ },
  "myntra-20216024": {
   "_fail": {
    "pinterest": 3
