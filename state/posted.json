@@ -505,12 +505,13 @@
  },
  "myntra-30472381": {
   "_fail": {
-   "pinterest": 2
+   "pinterest": 3
   },
   "facebook": "2026-12-13T19:27:47+00:00 1358373194033893_122120968257530314",
   "facebook_reel": "2026-12-13T19:28:12+00:00 1645099853969518",
   "instagram": "2026-12-13T19:28:01+00:00 18081993746727746",
   "instagram_reel": "2026-12-13T19:28:41+00:00 18003394118825152",
+  "pinterest": "skipped 2026-12-14T00:10:02+00:00 HTTP 401: {'code': 3, 'message': \"Your token does not have sufficient permissions to perform this operation. Please ensure your token is authorized with the correct set of scopes. Missing: ['pins:read",
   "telegram": "2026-12-13T19:27:43+00:00 96",
   "threads": "2026-12-13T19:28:58+00:00 18119997824034741"
  },
